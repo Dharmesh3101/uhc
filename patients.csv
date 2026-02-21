@@ -1,0 +1,5 @@
+org_code,acc,pat_f_name,pat_l_name,dob,npi,payer_name,member_id,date,appt_type
+cls,322151,Victoria,Garza,09/24/1958,1720243736,UHC,134210421,02/11/2026,ARTERIO
+cls,322151,Victoria,Garza,09/24/1958,1720243736,UHC,134210421,02/11/2026,NST EXERCI
+cls,177028,Stefanie,Smith,12/09/1981,1720243736,CVCP - UHC,912606858,02/11/2026,Rflx Study
+
