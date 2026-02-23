@@ -1,7 +1,7 @@
 {
-    "username": "clsdivya102225",
-    "password": "Apple@2026",
-    "totp_seed": "TSTT4VY3RD34QZEVUSYAUC6CCNRL3QAI",
+    "username": "hfg",
+    "password": "ja@wam234",
+    "totp_seed": "TSTT4VY3RD34QZEVUSYAUC6CCNRL3QAI8DSC4S9SCV8FE6G0REAFDDRDSULM",
     "url": "https://identity.onehealthcareid.com/oneapp/index.html#/login",
     "csv_file": "patients.csv",
     "download_dir": "",
@@ -9,4 +9,5 @@
         "1720243736": "003542972",
         "another_npi": "another_id"
     }
+
 }
